@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HeyPico.ai Code Test</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50 min-h-screen p-6 font-sans">
+    <div class="max-w-3xl mx-auto">
+      <h1 class="text-3xl font-bold text-center mb-6 text-gray-800">
+        Search Places via Local LLM + OSM
+      </h1>
+
+      <div
+        class="flex mb-6 gap-2 p-4 bg-white rounded-lg shadow-md items-center"
+      >
+        <span class="text-gray-400 text-xl mr-2">🔍</span>
+        <input
+          type="text"
+          id="prompt"
+          placeholder="Find cafes in Singapore"
+          class="flex-1 px-4 py-2 border rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-400"
+        />
+        <button
+          onclick="searchPlaces()"
+          class="px-4 py-2 bg-blue-500 text-white rounded-lg shadow hover:bg-blue-600 transition"
+        >
+          Search
+        </button>
+      </div>
+
+      <div id="results" class="space-y-4"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
